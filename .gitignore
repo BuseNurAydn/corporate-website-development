@@ -1,0 +1,30 @@
+
+# Dependencies
+**/node_modules/
+
+# Next.js
+**/.next/
+**/out/
+
+# Build
+**/build/
+**/dist/
+**/bin/
+**/obj/
+
+# Environment variables
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+**/npm-debug.log*
+**/yarn-debug.log*
+
+# IDE
+**/.vscode/
+**/.idea/
+
+# OS
+.DS_Store
+Thumbs.db
